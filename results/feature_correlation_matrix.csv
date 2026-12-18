@@ -1,0 +1,4 @@
+,offered_load_mbps,throughput_mbps,link_utilization_percent
+offered_load_mbps,1.0,0.7030462718386846,0.7030462718386844
+throughput_mbps,0.7030462718386846,1.0,1.0000000000000004
+link_utilization_percent,0.7030462718386844,1.0000000000000004,1.0

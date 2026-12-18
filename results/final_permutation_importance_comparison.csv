@@ -1,0 +1,4 @@
+Feature,Random Forest,XGBoost
+link_utilization_percent,0.0197384246699222,0.0
+offered_load_mbps,0.3167961080547934,0.3670103092783506
+throughput_mbps,0.0214494031470428,-0.0084689817326822
